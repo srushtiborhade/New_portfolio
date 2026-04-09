@@ -1,0 +1,141 @@
+:root {
+    --primary: #ff4d6d;
+    --bg-dark: #0f0f0f;
+    --bg-light: #ffffff;
+    --text-dark: #ffffff;
+    --text-light: #000000;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-dark);
+    transition: 0.3s;
+}
+
+/* Light Mode */
+.light {
+    --bg-dark: #ffffff;
+    --text-dark: #000000;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+}
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links a {
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.toggle-btn {
+    font-size: 20px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #101010, #1a1a1a, #000000);
+    animation: gradientMove 6s infinite alternate;
+}
+@keyframes gradientMove {
+    0% {background-position: 0%;}
+    100% {background-position: 100%;}
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+.hero .name {
+    color: var(--primary);
+}
+
+.btn {
+    background: var(--primary);
+    padding: 10px 25px;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+.dark {
+    background: #1a1a1a;
+    border-radius: 10px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+    gap: 15px;
+}
+.skills-grid span {
+    background: var(--primary);
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* PROJECTS */
+.project-card {
+    background: #111;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: scale(1.03);
+}
+
+/* CONTACT */
+.contact-section {
+    text-align: center;
+}
+.social-links a {
+    margin: 0 10px;
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+}
